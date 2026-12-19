@@ -1,0 +1,21 @@
+# File sistem
+.DS_Store
+__MACOSX/
+._*
+
+# File ZIP
+*.zip
+
+# Konfigurasi rahasia
+.env
+.env.*
+!.env.example
+*secret*.json
+*credentials*.json
+
+# Folder yang tidak diperlukan
+node_modules/
+.vscode/
+
+# Log
+*.log
